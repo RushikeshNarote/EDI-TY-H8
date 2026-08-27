@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+.venv
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.next/
+out/
+build/
+dist/
+
+# Local Storage and Outputs
+backend/uploads/
+reports/*.pdf
+reports/generated/
+.DS_Store
+
+# PyTorch Model Weights
+ai_models/weights/*.pt
+ai_models/weights/*.pth
+ai_models/weights/*.bin
+ai_models/weights/*.onnx
+ai_models/weights/cache/
